@@ -1,0 +1,12 @@
+name = "ruma-api-netlify"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITE_ORIGIN = "https://rumalmx.netlify.app"
+SITE_ORIGIN_ALT = "https://ruma.netlify.app"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ruma-netlify"
+database_id = "cb7af5b6-070a-4142-ba49-4597aca915a5"
